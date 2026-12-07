@@ -1,37 +1,21 @@
-Hi there 👋, I am Peterside Rudolph
-![gif3](https://user-images.githubusercontent.com/111272189/227746828-a23a8ad3-5227-411b-80cc-c45f0fe23602.gif)
+# Hi, I'm Rudolph Peterside
 
-I specialize in data Engineering, visualization, and full-stack development, leveraging Python, SQL, and JavaScript to create data-driven solutions that drive business growth. Passionate about machine learning, automation, and optimizing decision-making with data, I enjoy working on projects that blend data science and software engineering.
+I'm a data engineer. I build data pipelines in Python and SQL, and I also build small AI tools on top of data.
 
-🔹 Tech Stack: Python, SQL, JavaScript, React.js, Node.js, Power BI, Looker, Snowflake
-🔹 Interests: Data Analytics, Machine Learning, A/B Testing, Business Intelligence, Fintech, DeFi
-🔹 Projects: AI-Driven Sales Dashboards, E-Commerce Analytics, Automated Reporting Systems
+[LinkedIn](https://www.linkedin.com/in/rudolph-peterside) · [Email](mailto:petersideudogwu7@gmail.com)
 
-📊 Let’s connect! Check out my work and feel free to collaborate! 🚀
+## Tools I use
 
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c696e6b6564696e2d2532333030373742352e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227747210-a5d62ebc-ee96-41dc-8e58-cf663f6ff25f.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f696e7374616772616d2d2532333833334142342e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d696e7374616772616d266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227746897-0fc63169-4436-4492-9e38-bf33d166fee5.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f747769747465722d2532333144413146322e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d74776974746572266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227746862-5a003248-3a37-4807-8659-686424571372.svg)
+- **Languages:** Python, SQL
+- **Pipelines:** Airflow, dbt, Docker
+- **Data warehouses and databases:** BigQuery, Snowflake, PostgreSQL
+- **Dashboards:** Looker Studio, Power BI, Metabase
 
-Programming Languages
+## Selected projects
 
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f68746d6c352532302d2532334533344632362e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d68746d6c35266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227746953-e94ab01d-d2c5-4bad-89d8-8f743ae4e92c.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f637373332532302d2532333135373242362e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d63737333266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227746959-04cb4261-6014-475d-b93d-8c74c6488db9.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6a6176617363726970742532302d2532333332333333302e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d253233463744463145](https://user-images.githubusercontent.com/111272189/227746968-2c3a16ab-3478-4050-91e4-48a794aba53a.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f707974686f6e2532302d2532333134333534432e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227747295-63dd9236-79b6-48c9-be1a-7295260ccde6.svg)
-
-Frameworks
-
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742532302d2532333030353939432e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227746978-9326c1d7-29c2-46b7-ad8b-d2bdd386ce3f.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e6f64652532302d2537343544463637442e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d6e6f64652e6a73266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227746983-6b5411bc-3d6c-47ea-a435-617bdf337c65.svg)
-
-Databases
-
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6d7973716c2d2532333030662e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d6d7973716c266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227747355-f8c20452-9be9-419b-86da-5e70209a38eb.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6d6f6e676f64622d2537343544463637442e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d6d6f6e676f6462266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227747367-54870122-c6b6-4218-9d85-7ae92fac4377.svg)
-
-Version Control
-
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6769742532302d2532334630353033332e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d676974266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227747383-d1a28a90-abb5-4b5f-93a7-e333bea18325.svg)
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6769746875622532302d2532333132313031312e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/111272189/227747392-bcf3d995-660f-478b-88be-d335f1d8c446.svg)
-
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [nyc-taxi-pipeline](https://github.com/Dolphinator7/nyc-taxi-pipeline) | Loads and checks over a million taxi trips a month | Airflow, PostgreSQL, Docker, Metabase |
+| [supportwise-dashboard](https://github.com/Dolphinator7/supportwise-dashboard) | Lets you ask questions about support tickets and get charts back | Streamlit, FastAPI, Python |
+| [Rag-pipeline](https://github.com/Dolphinator7/Rag-pipeline) | Answers questions from your own documents | FAISS, SentenceTransformers, Groq |
+| [airtable-automation](https://github.com/Dolphinator7/airtable-automation) | Sorts and shortlists contractor applications | Python, Airtable API, Groq |
