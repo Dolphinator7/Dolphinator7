@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
-  <title id="t">Rudolph Peterside. AI engineer with a data engineering background.</title>
+  <title id="t">Rudolph Peterside. AI engineer · AI automation · Data pipelines.</title>
   <desc id="d">Data flows from three sources into a database, through an AI step, and out as a chart and a written answer.</desc>
   <style>
     .bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow 6s ease-out infinite}
@@ -24,7 +24,7 @@
   <g fill="#7fb4ea"><rect class="bar" style="animation-delay:0.0s" x="1124" y="96" width="7" height="12" rx="1"/><rect class="bar" style="animation-delay:0.12s" x="1135" y="88" width="7" height="20" rx="1"/><rect class="bar" style="animation-delay:0.24s" x="1146" y="78" width="7" height="30" rx="1"/><rect class="ln" style="animation-delay:0.0s" x="1124" y="180" width="32" height="5" rx="2"/><rect class="ln" style="animation-delay:0.15s" x="1124" y="190" width="24" height="5" rx="2"/><rect class="ln" style="animation-delay:0.3s" x="1124" y="200" width="29" height="5" rx="2"/></g>
   <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
     <text x="60" y="128" font-size="54" font-weight="700" fill="#ffffff">Rudolph Peterside</text>
-    <text x="62" y="176" font-size="26" fill="#bcd6f2">AI engineer with a data engineering background</text>
+    <text x="62" y="176" font-size="26" fill="#bcd6f2">AI engineer · AI automation · Data pipelines</text>
   </g>
   <path class="rule" d="M62 208 H126" stroke="#ffb84d" stroke-width="4" stroke-linecap="round"/>
 </svg>

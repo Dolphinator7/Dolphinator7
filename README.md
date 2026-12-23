@@ -1,6 +1,6 @@
-![Rudolph Peterside, AI engineer with a data engineering background](images/banner.svg)
+![Rudolph Peterside, AI engineer: AI automation and data pipelines](images/header.svg)
 
-I'm an AI engineer who also builds the data side: pipelines, warehouse models, APIs and the AI features on top. I care most about answers you can check.
+I'm an AI engineer. I automate routine work with AI and build the data pipelines and APIs behind it. I care most about answers you can check.
 
 **[LinkedIn](https://www.linkedin.com/in/rudolph-peterside)** · **[Email](mailto:dolphpeterside@gmail.com)** · Port Harcourt, Nigeria, working remotely
 
