@@ -1,23 +1,40 @@
-![Rudolph Peterside, data engineer who builds AI products](images/banner.svg)
+![Rudolph Peterside, AI engineer with a data engineering background](images/banner.svg)
 
-I build the whole path from raw data to something people use: pipelines, warehouse models, APIs and the AI features on top. I care most about answers you can check.
+I'm an AI engineer who also builds the data side: pipelines, warehouse models, APIs and the AI features on top. I care most about answers you can check.
 
 **[LinkedIn](https://www.linkedin.com/in/rudolph-peterside)** · **[Email](mailto:dolphpeterside@gmail.com)** · Port Harcourt, Nigeria, working remotely
 
-## Featured project: Frannie AI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/steps-dark.svg">
+  <img src="images/steps-light.svg" alt="How I build: collect, check, model, answer, then a person approves">
+</picture>
 
-A CRM for small service businesses. AI reads each sales enquiry and drafts a reply, and a person approves it before anything is sent. An hourly pipeline is set up to load the data into a warehouse, which feeds the analytics page below.
+## Featured project: [AtlasOps](https://github.com/Dolphinator7/ai-automation-platform)
 
-![Frannie AI analytics page with conversion figures, a weekly chart and a sales funnel](images/frannie-ai.png)
+A platform for automating routine work with AI while keeping people in charge. Risky steps pause until a second person approves them, and AI answers are scored against known results.
 
-- **Data:** incremental loads, dbt models with 38 data tests, and an hourly Airflow schedule
-- **AI:** checked outputs and human approval on every reply
-- **Privacy:** no emails, phone numbers or messages reach the warehouse
-- **Quality:** 115 API tests, run automatically with the pipeline and web checks
+[![AtlasOps showing a high-risk refund step waiting for approval](images/atlasops.png)](https://github.com/Dolphinator7/ai-automation-platform)
 
-*Python, FastAPI, PostgreSQL, dbt, Airflow, Next.js, TypeScript.* The figures shown are demo data. The code is private for now, and I'm happy to walk you through it.
+- **Reliable:** a job queue with retries, so another worker can pick up if one stops
+- **Tested AI:** accuracy, precision, recall and F1, with a minimum score to pass
+- **Secure:** encrypted credentials, signed webhooks, roles and rate limits
+- **Checked:** 225 API tests, run automatically on every change
+
+*Python, FastAPI, PostgreSQL, Next.js, TypeScript*
 
 ## More projects
+
+### [Franny Clinical Coding](https://github.com/Dolphinator7/franny-clinical-coding)
+
+Helps medical coders turn clinical notes into ICD-10 codes. It shows the evidence for each suggestion, and a coder and a reviewer make the final decision. All patients are made up. *FastAPI, PostgreSQL, React*
+
+[![Clinical note with suggested codes and accept or reject buttons](images/franny-coding.png)](https://github.com/Dolphinator7/franny-clinical-coding)
+
+### Frannie AI
+
+A CRM for small service businesses. AI drafts a reply to each sales enquiry and a person approves it before it's sent. An hourly pipeline is set up to feed the analytics page below, which shows demo data. The code is private for now, and I'm happy to walk you through it. *FastAPI, dbt, Airflow, Next.js*
+
+![Frannie AI analytics page with conversion figures, a weekly chart and a sales funnel](images/frannie-ai.png)
 
 ### [SupportWise](https://github.com/Dolphinator7/supportwise-dashboard)
 
@@ -37,7 +54,7 @@ Loads over a million taxi trips a month into PostgreSQL, removes impossible reco
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python, SQL, TypeScript |
-| Data | Airflow, dbt, BigQuery, Snowflake, PostgreSQL |
 | AI | RAG, embeddings, tool calling, output evaluation |
+| Data | Airflow, dbt, BigQuery, Snowflake, PostgreSQL |
+| Languages | Python, SQL, TypeScript |
 | Backend and infrastructure | FastAPI, Docker, Terraform, Google Cloud, GitHub Actions |
