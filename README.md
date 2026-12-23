@@ -13,7 +13,7 @@ I'm an AI engineer who also builds the data side: pipelines, warehouse models, A
 
 A platform for automating routine work with AI while keeping people in charge. Risky steps pause until a second person approves them, and AI answers are scored against known results.
 
-[![AtlasOps showing a high-risk refund step waiting for approval](images/atlasops.png)](https://github.com/Dolphinator7/ai-automation-platform)
+[![AtlasOps workflow list with three published demo workflows](images/atlasops.png)](https://github.com/Dolphinator7/ai-automation-platform)
 
 - **Reliable:** a job queue with retries, so another worker can pick up if one stops
 - **Tested AI:** accuracy, precision, recall and F1, with a minimum score to pass
