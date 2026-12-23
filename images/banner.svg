@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="t">
+  <title id="t">Rudolph Peterside. Data engineer who builds AI products.</title>
+  <rect width="1200" height="280" rx="14" fill="#0b1f3a"/>
+  <g fill="none" stroke="#3a6ea8" stroke-width="2">
+    <path d="M770 70 C840 70 840 140 900 140"/>
+    <path d="M770 140 H900"/>
+    <path d="M770 210 C840 210 840 140 900 140"/>
+    <path d="M960 140 H1030"/>
+    <path d="M1070 128 C1100 100 1100 90 1124 90"/>
+    <path d="M1070 152 C1100 180 1100 190 1124 190"/>
+  </g>
+  <g fill="#7fb4ea">
+    <circle cx="764" cy="70" r="9"/><circle cx="764" cy="140" r="9"/><circle cx="764" cy="210" r="9"/>
+  </g>
+  <g fill="#0b1f3a" stroke="#7fb4ea" stroke-width="3">
+    <path d="M904 116 v48 c0 9 56 9 56 0 v-48"/>
+    <ellipse cx="932" cy="116" rx="28" ry="9"/>
+    <path d="M904 140 c0 9 56 9 56 0" fill="none"/>
+  </g>
+  <circle cx="1050" cy="140" r="22" fill="#ffb84d"/>
+  <g fill="#7fb4ea">
+    <rect x="1124" y="100" width="7" height="8"/><rect x="1134" y="90" width="7" height="18"/><rect x="1144" y="78" width="7" height="30"/>
+    <rect x="1124" y="180" width="32" height="5" rx="2"/><rect x="1124" y="190" width="24" height="5" rx="2"/><rect x="1124" y="200" width="29" height="5" rx="2"/>
+  </g>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="60" y="128" font-size="54" font-weight="700" fill="#ffffff">Rudolph Peterside</text>
+    <text x="62" y="176" font-size="26" fill="#bcd6f2">Data engineer who builds AI products</text>
+  </g>
+</svg>
