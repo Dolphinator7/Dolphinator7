@@ -2,7 +2,7 @@
 
 I build the whole path from raw data to something people use: pipelines, warehouse models, APIs and the AI features on top. I care most about answers you can check.
 
-**[LinkedIn](https://www.linkedin.com/in/rudolph-peterside)** · Port Harcourt, Nigeria, working remotely
+**[LinkedIn](https://www.linkedin.com/in/rudolph-peterside)** · **[Email](mailto:dolphpeterside@gmail.com)** · Port Harcourt, Nigeria, working remotely
 
 ## Featured project: Frannie AI
 
